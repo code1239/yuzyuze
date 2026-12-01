@@ -20,3 +20,4 @@ app/work/
 
 # Vercel
 .vercel
+.env*
