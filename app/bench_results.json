@@ -1,0 +1,77 @@
+{
+ "fp8": {
+  "cold": {
+   "ok": true,
+   "wall_s": 206.8,
+   "vram_peak_mb": 11394,
+   "exec_s": 205.3
+  },
+  "warm": {
+   "ok": true,
+   "wall_s": 182.2,
+   "vram_peak_mb": 10156,
+   "exec_s": 181.0
+  },
+  "sec_per_step_est": 41.5
+ },
+ "fp8_fast": {
+  "cold": {
+   "ok": true,
+   "wall_s": 170.2,
+   "vram_peak_mb": 9433,
+   "exec_s": 168.2
+  },
+  "warm": {
+   "ok": true,
+   "wall_s": 166.4,
+   "vram_peak_mb": 9872,
+   "exec_s": 165.8
+  },
+  "sec_per_step_est": 37.7
+ },
+ "gguf_q4": {
+  "cold": {
+   "ok": true,
+   "wall_s": 245.0,
+   "vram_peak_mb": 9361,
+   "exec_s": 243.5
+  },
+  "warm": {
+   "ok": true,
+   "wall_s": 216.5,
+   "vram_peak_mb": 9296,
+   "exec_s": 215.4
+  },
+  "sec_per_step_est": 50.1
+ },
+ "fp8_fast+sage": {
+  "cold": {
+   "ok": true,
+   "wall_s": 160.3,
+   "vram_peak_mb": 11442,
+   "exec_s": 158.4
+  },
+  "warm": {
+   "ok": true,
+   "wall_s": 140.2,
+   "vram_peak_mb": 10288,
+   "exec_s": 139.8
+  },
+  "sec_per_step_est": 31.2
+ },
+ "fp8+sage": {
+  "cold": {
+   "ok": true,
+   "wall_s": 136.2,
+   "vram_peak_mb": 10397,
+   "exec_s": 134.6
+  },
+  "warm": {
+   "ok": true,
+   "wall_s": 118.6,
+   "vram_peak_mb": 10507,
+   "exec_s": 118.1
+  },
+  "sec_per_step_est": 25.8
+ }
+}

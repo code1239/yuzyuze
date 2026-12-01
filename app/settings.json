@@ -1,0 +1,10 @@
+{
+  "comfy_root": "C:\\Users\\user\\Desktop\\Coding\\wan\\ComfyUI_windows_portable",
+  "comfy_url": "http://127.0.0.1:8188",
+  "cookie_browser": "firefox",
+  "default_output_quality": "480p",
+  "default_download_height": 480,
+  "default_model": "fp8",
+  "comfy_args": ["--use-sage-attention"],
+  "port": 7860
+}

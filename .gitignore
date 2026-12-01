@@ -1,0 +1,22 @@
+# ComfyUI install, models and downloads (tens of GB, installed per machine)
+ComfyUI_windows_portable/
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node / build
+node_modules/
+dist/
+
+# Generated clips, results and uploads
+app/work/
+
+# Logs
+*.log
+
+# Vercel
+.vercel
